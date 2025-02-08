@@ -1,0 +1,25 @@
+[user]
+  name = Jamie Ross
+  email = assiremidurar@outlook.com
+
+[core]
+  editor = vim
+  excludesfile = ~/.gitignore_global
+  pager = less -FRX
+
+[color]
+  ui = auto
+
+[init]
+  defaultBranch = main
+
+[pull]
+  rebase = false
+
+[alias]
+  st = status
+  co = checkout
+  br = branch
+  ci = commit
+  lg = log --oneline --decorate --graph -20
+  unstage = reset HEAD --
